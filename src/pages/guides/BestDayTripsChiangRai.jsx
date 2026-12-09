@@ -125,9 +125,6 @@ const BestDayTripsChiangRai = () => {
             It's important to note, there are <u>two</u> "adventure" itineraries provided in this guide. <u>Each of which
             may take a full day or two to complete</u>, depending on your pace and interests. I hope these ideas help you plan your own trip to this amazing place!
         </p>
-        <figure className="guide-author-photo">
-          <img src={john} alt="John, author" loading="lazy" />
-        </figure>
       </section>
 
       {/* Section 1 */}
